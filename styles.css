@@ -1,0 +1,155 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff5f5;
+}
+
+/* Header */
+header {
+    background-color: #e75480;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    background-color: #ffb6c1;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #6b1735;
+    margin: 20px;
+    font-weight: bold;
+}
+
+/* Home Banner */
+.banner {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #ffe4e9;
+}
+
+.banner h2 {
+    color: #d6336c;
+    font-size: 35px;
+}
+
+.banner p {
+    margin: 15px;
+    font-size: 18px;
+}
+
+.banner button {
+    background-color: #e75480;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Cake Section */
+.cakes {
+    padding: 40px;
+    text-align: center;
+}
+
+.cakes h2 {
+    color: #d6336c;
+    margin-bottom: 30px;
+}
+
+/* Cake Cards */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    color: #d6336c;
+    margin: 12px;
+}
+
+.card p {
+    margin: 10px;
+}
+
+.card button {
+    background-color: #e75480;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover,
+.banner button:hover {
+    background-color: #c2185b;
+}
+
+/* Contact */
+.contact {
+    background-color: #ffe4e9;
+    text-align: center;
+    padding: 35px;
+}
+
+.contact h2 {
+    color: #d6336c;
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #e75480;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    nav a {
+        margin: 8px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .banner h2 {
+        font-size: 25px;
+    }
+}
